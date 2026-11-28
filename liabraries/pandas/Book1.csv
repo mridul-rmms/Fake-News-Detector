@@ -1,0 +1,9 @@
+﻿ID,Name,City,Marks,Subject,JoinDate
+1,Amit,Delhi,85,Math,2023-01-10
+2,Riya,Mumbai,78,Science,2023-02-15
+3,John,Delhi,92,Math,2023-03-12
+4,Neha,Chennai,65,English,2023-01-25
+5,Arjun,Mumbai,88,Science,2023-04-01
+6,Kavya,Delhi,75,English,2023-02-20
+7,Rahul,Chennai,90,Math,2023-03-18
+8,Sara,Mumbai,,Science,2023-01-30
