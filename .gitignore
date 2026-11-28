@@ -1,0 +1,28 @@
+# ── Dataset files (download from Kaggle; see data/README.md) ──────────────
+data/
+*.csv
+
+# ── Python cache ───────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Jupyter / IPython ──────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Virtual environments ───────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE / editor temp files ────────────────────────────────────────────────
+tempCodeRunnerFile.*
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS files ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
